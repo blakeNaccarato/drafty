@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.14"
 resolution-markers = [
     "sys_platform == 'win32'",
@@ -715,14 +715,28 @@ dev = [
 
 [[package]]
 name = "dulwich"
-version = "0.23.2"
+version = "1.2.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1b/d1/456dd15150702523d7a6cb7a4efc227b6c53226215a60e0c569e7a496979/dulwich-0.23.2.tar.gz", hash = "sha256:a152ebb0e95bc0f23768be563f80ff1e719bf5c4f5c2696be4fa8ab625a39879", size = 704361, upload-time = "2025-07-07T09:06:23.629Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/de/17/0a0fa2b998cd9a852b1aa901e3f6145f13a4334f64b91564847e5880968d/dulwich-1.2.9.tar.gz", hash = "sha256:b395466b78eb5c36baf34381b8b831fd26da8a44b428a2eea1d57ba53f68a234", size = 1309797, upload-time = "2026-07-06T20:57:23.202Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/15/59/1e86420456b267a281e5e9e8a39994ef4e24121a2d234e3e081df707e50f/dulwich-0.23.2-py3-none-any.whl", hash = "sha256:0b0439d309cf808f7955f74776981d9ac9dc1ec715aa39798de9b22bb95ac163", size = 389522, upload-time = "2025-07-07T09:06:22.345Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/de/eedd1658b22322966f74aedf7c7216fd89dd1d2f289b7cad086c111444f3/dulwich-1.2.9-cp314-cp314-android_24_arm64_v8a.whl", hash = "sha256:ad55ec9bb7dc354f92970b10ab148d7ab8302f3afd1c5629f3fac486521c7a82", size = 1512234, upload-time = "2026-07-06T20:56:56.118Z" },
+    { url = "https://files.pythonhosted.org/packages/82/23/cd8c3fafa1a2e36828183d8eff68300815278693cebba4393ca3efd84902/dulwich-1.2.9-cp314-cp314-android_24_x86_64.whl", hash = "sha256:0386ab471ac01c1b862ff23845d637d5069270c376de49b4fafaae82f7b1e1f8", size = 1502432, upload-time = "2026-07-06T20:56:57.725Z" },
+    { url = "https://files.pythonhosted.org/packages/d1/13/98ed0b94b6c82f61d3ea0ddc179b4f8486f88633f50fb55fe48b25312686/dulwich-1.2.9-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:18c3cb9a9eca46e1cdf4a95c0e4de82ed6e67e6f1c499affd70c1eb696a5aeaa", size = 1375621, upload-time = "2026-07-06T20:56:59.296Z" },
+    { url = "https://files.pythonhosted.org/packages/49/6f/2f66002c2e2df32473e8aa887e2ea28b8dab43d705ef278611466cddbc65/dulwich-1.2.9-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:769b5e8a9e8aaf25e4cf327030d5edbf5558df661ba5e13ff48edeca0034e5f0", size = 1358886, upload-time = "2026-07-06T20:57:01.334Z" },
+    { url = "https://files.pythonhosted.org/packages/87/fb/b42656d2cf8c4c3fc3ac18b4825eafb4000845bc3b010ad9b939486333a9/dulwich-1.2.9-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:9263f68eefe21c84fd950c221ad8c4752be5ca6aa28362c7662e3d6a1c16ecbc", size = 1485600, upload-time = "2026-07-06T20:57:03.086Z" },
+    { url = "https://files.pythonhosted.org/packages/27/34/8c66d16d04cf6deb5bc8b3c63a43a8798ef6dfb615416339c38cacd3663f/dulwich-1.2.9-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:342e86cae4de7eb92ab575e73d582008045c7d6167e26190f21396a53b6eefd6", size = 1513064, upload-time = "2026-07-06T20:57:04.965Z" },
+    { url = "https://files.pythonhosted.org/packages/df/15/74db0ec2b93a59f88a3d2b53785c80dade0194f9c0b6cad35c0789938614/dulwich-1.2.9-cp314-cp314-win32.whl", hash = "sha256:cc8e526db5e0671390c417b9cebabeaf60f50ab86f35e9d481445b51be0bc4b5", size = 1046631, upload-time = "2026-07-06T20:57:06.847Z" },
+    { url = "https://files.pythonhosted.org/packages/b9/cb/88aacef54960ed00fdb593381ff3873621ea5150a3649a911957c3bacf01/dulwich-1.2.9-cp314-cp314-win_amd64.whl", hash = "sha256:01357ee607bed532148cd57fa72ebd6994cbea262d4ef0498493fa4cfcec7235", size = 1107319, upload-time = "2026-07-06T20:57:08.445Z" },
+    { url = "https://files.pythonhosted.org/packages/35/ad/7e932a8c7162f7c0782b4b5b352cf50ac70a09537c2329b05f5e23d47d09/dulwich-1.2.9-cp314-cp314t-macosx_10_15_x86_64.whl", hash = "sha256:f1ce4761460162596f3c00b61057c66fce07bcfc89de94c1c3a027ea9e675ec3", size = 1420753, upload-time = "2026-07-06T20:57:10.074Z" },
+    { url = "https://files.pythonhosted.org/packages/ea/48/67c5d528cd0357a52d4a9695d50b0bed1b54f31b5c67cccc8bac2a3a2d24/dulwich-1.2.9-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:69e231d2d4d57ba0d9767ec7c250e7d589575a3e1dff7fc3871658b9659b49e3", size = 1359039, upload-time = "2026-07-06T20:57:11.777Z" },
+    { url = "https://files.pythonhosted.org/packages/36/ea/953950919b56613d881d4d4528521f34dbdf4ab9fe32a7b754e7ef28e259/dulwich-1.2.9-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:264267b207cc19b2460a27b2b20c40b681e6712b1df857a8993fe4e9ab977f9a", size = 1440233, upload-time = "2026-07-06T20:57:13.46Z" },
+    { url = "https://files.pythonhosted.org/packages/23/1a/9f8f9b3e4d4d3a7f49967100e48b65d017f6864080e73ce6ed18e29ec999/dulwich-1.2.9-cp314-cp314t-manylinux_2_28_x86_64.whl", hash = "sha256:19a9c89066329d6a8089eebb300c9d78d4927db51c48dc3e30973971b524807d", size = 1466584, upload-time = "2026-07-06T20:57:15.348Z" },
+    { url = "https://files.pythonhosted.org/packages/40/12/7aa47eb1c71b6f816c56104c881b41108d0d1c56668c610adf8f1db23507/dulwich-1.2.9-cp314-cp314t-win32.whl", hash = "sha256:083500a95ca29902a0872d04210802139b52a7d30d322ebaf6711e5d62a0d98d", size = 1046339, upload-time = "2026-07-06T20:57:17.691Z" },
+    { url = "https://files.pythonhosted.org/packages/29/57/3002d1f42a351cf79f0631166338570221b6c331e6b65fbce61bbffcc22f/dulwich-1.2.9-cp314-cp314t-win_amd64.whl", hash = "sha256:f99f886be2816ad36fe9abfdeacf3b31eb5dcaa0479e6c7c8ad814426bf4b5b3", size = 1063687, upload-time = "2026-07-06T20:57:19.657Z" },
+    { url = "https://files.pythonhosted.org/packages/cd/f9/a6677c0e698b5b781d663eb394bd15cc69c4a270b11cdcc128076753d75c/dulwich-1.2.9-py3-none-any.whl", hash = "sha256:79ff0ff35c4e17ccd58f9bfb23f4f8d416b0b09337b8c99ee3b4f10459bb0d68", size = 711459, upload-time = "2026-07-06T20:57:21.516Z" },
 ]
 
 [[package]]
@@ -1706,7 +1720,7 @@ name = "pexpect"
 version = "4.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "ptyprocess", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
+    { name = "ptyprocess" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/42/92/cc564bf6381ff43ce1f4d06852fc19a2f11d180f23dc32d9588bee2f149d/pexpect-4.9.0.tar.gz", hash = "sha256:ee7d41123f3c9911050ea2c2dac107568dc43b2d3b0c7557a33212c398ead30f", size = 166450, upload-time = "2023-11-25T09:07:26.339Z" }
 wheels = [
